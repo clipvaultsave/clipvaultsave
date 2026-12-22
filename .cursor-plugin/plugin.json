@@ -1,0 +1,13 @@
+{
+  "name": "clipvault",
+  "displayName": "ClipVault",
+  "version": "1.0.0",
+  "description": "Save your own public clips from 36 platforms via the ClipVault remote MCP server. No login, no watermark.",
+  "author": { "name": "ClipVault", "url": "https://clipvaultsave.com" },
+  "homepage": "https://clipvaultsave.com",
+  "repository": "https://github.com/clipvaultsave/clipvaultsave",
+  "license": "MIT",
+  "keywords": ["video", "downloader", "mcp", "clipvault", "media"],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
